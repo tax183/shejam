@@ -1,0 +1,23 @@
+# Unity specific files
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VS and Rider settings
+.vs/
+.idea/
+*.sln
+*.csproj
+*.pidb
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+ 
